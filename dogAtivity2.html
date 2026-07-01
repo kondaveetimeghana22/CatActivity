@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+     #container{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        background-color: rgb(127, 205, 24);
+        align-items: center;
+        color:white;
+        height: 100vh;
+     }
+     button{
+        padding:7px 15px 7px 15px;
+        width: 115px;
+        height:45px;
+        margin:5px;
+        border-radius: 7px;
+        border : 1px solid rgb(255, 0, 212);
+        color:white;
+        cursor: pointer;
+        
+     }
+     #eat{
+        background-color: rgb(182, 199, 27);
+     }
+      #play{
+        background-color: rgb(255, 0, 0);
+     }
+      #sleep{
+        background-color: lightseagreen;
+     }
+     img{
+        width:500px;
+        height:400px;
+        /* border-radius:50% ; */
+     }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <img id="cat_image" src="https://media.tenor.com/pAGu0GUSUzMAAAAi/peace-peace-and-love.gif"/>
+    <div><button id="eat" onclick="catActivity('https://media1.tenor.com/m/C3jcJKFgluUAAAAd/ramen-ramen-cat.gif')">Eat</button>
+    <button id="play" onclick="catActivity('https://media1.tenor.com/m/HizVCf3Cn4kAAAAC/cat-playing-violin.gif')">Play</button>
+    <button id="sleep" onclick="catActivity('https://media1.tenor.com/m/9UUWjKSHvK0AAAAd/wake-up-hi.gif')">Sleep</button></div>
+    </div>
+
+    <script>
+        function catActivity(url){
+        let cur_item=  document.getElementById('cat_image') 
+        cur_item.src=url
+         
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    #container{
+        display:flex;
+        flex-direction:column;
+        justify-content:center;
+        background-color:lightblue;
+        align-items:center;
+        color:white;
+        height:200px;
+    }
+    button{
+        padding:7px 14px 7px 14px;
+        width:115px;
+        height:30px;
+        margin:5px;
+        border-radius:5px;
+        border:1px solid black;
+        color:green;
+        cursor:pointer;
+    }
+    #eat{
+        background-color:hotpink;
+    }
+    #sleep{
+        background-color:lightsalmon;
+    }
+    #play{
+        background-color:greenyellow;
+    }
+    img{
+        width:200px;
+        height:200px;
+        border-radius:50%
+    }
+
+    </style>
+</head>
+<body>
+    <div id="container">
+        <img id="dog_image" src="https://tenor.com/en-GB/view/cat-kitty-love-heart-heart-meme-gif-8544738290039808053" alt="Dog">
+    <div><button id="eat" onclick="dogActivity('https://tenor.com/en-GB/view/ramen-ramen-cat-eating-noodles-gif-826652581506881253')">eat</button>
+    <button id="sleep" onclick="dogActivity('https://tenor.com/en-GB/view/sleepy-kitty-lazy-gif-10910850721341378272')">sleep</button>
+    <button id="play" onclick="dogActivity('https://tenor.com/en-GB/view/oscar-cat-cat-playing-oscar-cat-meow-gif-7383529518696188019')">play</button></div>
+    </div>
+    <script>
+        function dogActivity(url){
+        let cur_item=document.getElementById("dog_image");
+        cur_item.src=url;
+        }
+    </script>
+    
+</body>
+</html>
